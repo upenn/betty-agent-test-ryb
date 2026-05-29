@@ -30,7 +30,7 @@
     "react-markdown": "^9.0.3",
     "remark-gfm": "^4.0.0",
     "tailwind-merge": "^2.6.0",
-    "ws": "^8.20.0",
+    "ws": "^8.21.0",
     "zod": "^4.0.0"
   },
   "devDependencies": {
